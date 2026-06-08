@@ -1,0 +1,14 @@
+# Claude Code working files
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Captured frames / scratch images
+*.jpg
+*.jpeg
+*.png
+
+# Local launcher (machine-specific absolute paths)
+*.command
