@@ -42,8 +42,9 @@ KEYCHAIN_SERVICE = "open_photo_booth_gemini"  # where the API key lives in macOS
 # ----------------------------------------------------------------------------
 
 PROMPT = (
-    "Count the number of distinct people visible in this webcam photo of someone at their desk. "
-    "Count every person whose face or body is visible, including partial or background people. "
+    "Count the number of distinct people in this webcam photo who are facing toward the camera. "
+    "A person counts only if their face is turned toward the camera (eyes/face visible). "
+    "Do NOT count anyone whose head is turned away or facing in another direction. "
     "Reply with just the integer count."
 )
 
